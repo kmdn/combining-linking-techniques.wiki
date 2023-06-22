@@ -15,7 +15,7 @@ If you are running a custom CLiT installation, you may define a local API and cr
 * At most one system per file, but one system may be capable of and complete different tasks (eg. it may do mention detection and candidate generation)
 
 ### Relevant keys/values:
-
+```
  url=http://host.docker.internal:5001
  displayname=Custom Mention Detector
  md=
@@ -29,10 +29,11 @@ If you are running a custom CLiT installation, you may define a local API and cr
  filter=
  md_cg=
  md_ed=
+```
 
 ### Key explanations
-* url: Expects an IP address or a fully qualified URL to an endpoint to be queried
-* displayname: Expects a string value. It will be the display name in the demonstrator for this particular defined system
+* **url**: Expects an IP address or a fully qualified URL to an endpoint to be queried
+* **displayname**: Expects a string value. It will be the display name in the demonstrator for this particular defined system
 * md: Can it do **mention detection**? (Expect value: *true* / *false*)
 * cg: Can it do **candidate generation**? (Expect value: *true* / *false*)
 * ed: Can it do **entity disambiguation**? (Expect value: *true* / *false*)
