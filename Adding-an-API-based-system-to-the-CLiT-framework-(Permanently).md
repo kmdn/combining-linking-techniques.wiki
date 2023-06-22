@@ -34,10 +34,10 @@ If you are running a custom CLiT installation, you may define a local API and cr
 ### Key explanations
 * **url**: Expects an IP address or a fully qualified URL to an endpoint to be queried
 * **displayname**: Expects a string value. It will be the display name in the demonstrator for this particular defined system
+* md_cg_ed: Can it do the full **entity linking** pipeline aka. _combined_ mention detection, candidate generation and entity disambiguation? (Expect value: *true* / *false*)
 * md: Can it do **mention detection**? (Expect value: *true* / *false*)
 * cg: Can it do **candidate generation**? (Expect value: *true* / *false*)
 * ed: Can it do **entity disambiguation**? (Expect value: *true* / *false*)
-* md_cg_ed: Can it do the full **entity linking** pipeline aka. _combined_ mention detection, candidate generation and entity disambiguation? (Expect value: *true* / *false*)
 * md_cg: Can it do **_combined_ mention detection & candidate generation**? (Expect value: *true* / *false*)
 * cg_ed: Can it do **_combined_ candidate generation & entity disambiguation**? (Expect value: *true* / *false*)
 * md_ed: Can it do **_combined_ mention detection & entity disambiguation**? (Expect value: *true* / *false*)
