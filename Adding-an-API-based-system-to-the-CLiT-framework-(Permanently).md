@@ -15,9 +15,10 @@ If you are running a custom CLiT installation, you may define a local API and cr
 * At most one system per file, but one system may be capable of and complete different tasks (eg. it may do mention detection and candidate generation)
 
 ### Relevant keys/values:
+Example for a *full entity linker* (md_cg_ed=true) running at (url=)*http://host.docker.internal* with port *5001* which will be displayed as (displayname=)*Custom Entity Linker*.
 ```
  url=http://host.docker.internal:5001
- displayname=Custom Mention Detector
+ displayname=Custom Entity Linker
  md=
  cg=
  ed=
