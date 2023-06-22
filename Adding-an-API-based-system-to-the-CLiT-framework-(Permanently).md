@@ -11,7 +11,7 @@ If you are running a custom CLiT installation, you may define a local API and cr
 ### Requirements for a *.properties* file to be loaded properly:
 * It is in the appropriate mounted folder (by default: [*/properties*](https://github.com/kmdn/combining-linking-techniques/tree/main/properties))
 * File name ends in *.properties* (it does not matter what is written before the extension)
-* It has key definitions for **url**, **displayname** and one of the following so-called 'component types': **md, cg, ed, md_cg_ed, cg_ed, combiner, splitter, translator, filter, md_cg, md_ed**
+* It has key definitions for *url*, *displayname* and one of the following so-called 'component types': *md, cg, ed, md_cg_ed, cg_ed, combiner, splitter, translator, filter, md_cg, md_ed*
 * At most one system per file, but one system may be capable of and complete different tasks (eg. it may do mention detection and candidate generation)
 
 ### Relevant keys/values:
