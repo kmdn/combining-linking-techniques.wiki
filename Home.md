@@ -1,4 +1,4 @@
-# Welcome to the Combining Linking Techniques wiki!
+# Welcome to the *Combining Linking Techniques wiki*!
 
 Thank you for your interest, I hope we'll be of help to you!
 
